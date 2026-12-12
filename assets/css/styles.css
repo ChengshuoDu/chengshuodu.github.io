@@ -25,6 +25,8 @@ h2{font-size:clamp(32px,3.4vw,46px);letter-spacing:-.04em;line-height:1.15;margi
 .degrees article p:not(.meta){font-size:15px;color:var(--muted);margin:6px 0 0}
 .paper{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.4fr);gap:clamp(24px,3.5vw,44px);align-items:start;padding:23px 0 28px}
 .paper+.paper{border-top:1px solid var(--line)}
+.citation h3 a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.15em;text-decoration-thickness:1px}
+.citation h3 a:hover,.citation h3 a:focus-visible{color:var(--green);text-decoration-color:currentColor}
 .plate{background:#fff;border:1px solid #dce2d8;border-radius:4px;padding:12px;display:grid;align-items:center;min-height:155px}
 .plate img{display:block;width:100%;height:auto}
 .paper h3{font-size:clamp(21px,2.15vw,29px);line-height:1.23;letter-spacing:-.025em;text-wrap:pretty}

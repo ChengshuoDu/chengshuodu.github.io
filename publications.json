@@ -47,5 +47,33 @@
     "pdf": "papers/scot-aaai-2027.pdf",
     "code": "https://github.com/ChengshuoDu/SCOT",
     "alt": "SCOT decoding framework showing how token probabilities and semantic anchors determine the candidate set."
+  },
+  {
+    "id": "me-decoding",
+    "venue": "EMNLP 2026",
+    "title": "Beyond Truncation: Rethinking LLM Decoding as Ensemble Pruning",
+    "authors": ["Dunyao Xue", "Chengshuo Du", "Zhengbo Wang", "Wenlin Dai", "Cheng Meng"],
+    "proceedings": "https://aclanthology.org/2026.emnlp-main.743/"
+  },
+  {
+    "id": "mp-moe",
+    "venue": "ICML 2026",
+    "title": "Breaking the Echo Chamber: A Dynamic Ensemble Pruning Perspective on MoE",
+    "authors": ["Xinlai Kang", "Dunyao Xue", "Zhengbo Wang", "Chengshuo Du", "Xinghao Chen", "Hang Zhou", "Hanting Chen", "Cheng Meng"],
+    "proceedings": "https://proceedings.mlr.press/v306/kang26q.html"
+  },
+  {
+    "id": "rwgsl",
+    "venue": "ICDE 2025",
+    "title": "Towards Scalable and Efficient Graph Structure Learning",
+    "authors": ["Siqi Shen", "Wentao Zhang", "Chengshuo Du", "Chong Chen", "Fangcheng Fu", "Yingxia Shao", "Bin Cui"],
+    "proceedings": "https://doi.org/10.1109/ICDE65448.2025.00135"
+  },
+  {
+    "id": "bgslf",
+    "venue": "ACML 2022",
+    "title": "Balanced Spatial-Temporal Graph Structure Learning for Multivariate Time Series Forecasting: A Trade-off between Efficiency and Flexibility",
+    "authors": ["Weijun Chen", "Yanze Wang", "Chengshuo Du", "Zhenglong Jia", "Feng Liu", "Ran Chen"],
+    "proceedings": "https://proceedings.mlr.press/v189/chen23a.html"
   }
 ]

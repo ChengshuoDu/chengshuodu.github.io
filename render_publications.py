@@ -12,11 +12,20 @@ for paper in papers:
         label = escape(name)
         if name == "Chengshuo Du":
             label = f"<strong>{label}</strong>"
-        mark = "*" if name in paper["equal"] else ""
-        if name in paper["corresponding"]:
+        mark = "*" if name in paper.get("equal", []) else ""
+        if name in paper.get("corresponding", []):
             mark += "†"
         authors.append(label + (f"<sup>{mark}</sup>" if mark else ""))
     p = {k: escape(v, quote=True) for k, v in paper.items() if isinstance(v, str)}
+    if "proceedings" in p:
+        entries.append(f'''        <article class="paper citation" aria-labelledby="{p['id']}-title">
+          <p class="meta">{p['venue']}</p>
+          <div>
+            <h3 id="{p['id']}-title"><a href="{p['proceedings']}">{p['title']}</a></h3>
+            <p class="authors">{", ".join(authors)}</p>
+          </div>
+        </article>''')
+        continue
     entries.append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
           <div class="plate"><img src="assets/img/{p['id']}-framework.webp" alt="{p['alt']}"></div>
           <div class="paper-copy">
