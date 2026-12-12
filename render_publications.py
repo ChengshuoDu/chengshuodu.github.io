@@ -25,7 +25,7 @@ for paper in papers:
             <p class="authors">{", ".join(authors)}</p>
             <p class="abstract">{p['summary']}</p>
             <div class="links">
-              <a href="assets/papers/{p['id']}.pdf" aria-label="{p['id'].upper()} {p['pdfLabel']} (PDF)">{p['pdfLabel']} <span>PDF</span></a>
+              <a href="{p['pdf']}" aria-label="{p['id'].upper()} author version (PDF)">Paper (PDF)</a>
               <a href="{p['code']}" aria-label="{p['id'].upper()} code on GitHub">Code ↗</a>
             </div>
           </div>

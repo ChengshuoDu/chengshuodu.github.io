@@ -34,7 +34,6 @@ sup{font-size:.72em;line-height:0}
 .abstract{line-height:1.65}
 .links{display:flex;align-items:center;gap:19px;margin-top:14px}
 .links a{color:var(--green)}
-.links span{font-size:10px;letter-spacing:.04em;margin-left:3px;border:1px solid #a7b9a9;border-radius:3px;padding:1px 3px}
 .author-note{border-top:1px solid var(--line);padding-top:16px;margin:0;font-size:12px}
 .skip{position:absolute;top:-80px;background:white;padding:8px;z-index:2}.skip:focus{top:4px}
 @media(max-width:700px){.hero{grid-template-columns:1fr;gap:23px;padding:32px 0}.field{max-height:122px;width:100%;object-fit:cover;object-position:center}.degrees{grid-template-columns:1fr;gap:21px}.paper{grid-template-columns:1fr;gap:15px}.paper-copy{grid-row:1}.plate{min-height:0;max-width:440px}.plate img{max-height:170px;object-fit:contain}header{height:60px}.shell{padding-bottom:20px}section{padding:26px 0}h2{margin-bottom:18px}}
