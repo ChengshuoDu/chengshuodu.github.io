@@ -18,10 +18,8 @@
       "Cheng Meng"
     ],
     "venue": "AAAI 2027 · Accepted",
-    "summary": "SROT selects instruction-tuning examples by matching a target distribution. Examples compete for transport mass, so the selection accounts for how well they cover the target together.",
     "pdf": "papers/srot-aaai-2027.pdf",
-    "code": "https://github.com/ChengshuoDu/SROT",
-    "alt": "SROT framework for extracting gradient features and selecting instruction data with optimal transport."
+    "code": "https://github.com/ChengshuoDu/SROT"
   },
   {
     "id": "scot",
@@ -43,10 +41,8 @@
       "Cheng Meng"
     ],
     "venue": "AAAI 2027 · Accepted",
-    "summary": "SCOT chooses candidate tokens at each decoding step. It uses model probabilities to set token capacities and embedding distances to preserve distinct semantic directions.",
     "pdf": "papers/scot-aaai-2027.pdf",
-    "code": "https://github.com/ChengshuoDu/SCOT",
-    "alt": "SCOT decoding framework showing how token probabilities and semantic anchors determine the candidate set."
+    "code": "https://github.com/ChengshuoDu/SCOT"
   },
   {
     "id": "me-decoding",
