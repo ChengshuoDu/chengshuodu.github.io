@@ -2,11 +2,14 @@
 import json
 from html import escape
 from pathlib import Path
+from shutil import copyfile
 
 root = Path(__file__).resolve().parent
 papers = json.loads((root / "publications.json").read_text(encoding="utf-8"))
 entries = []
 for paper in papers:
+    if "pdf_source" in paper:
+        copyfile(root / paper["pdf_source"], root / paper["pdf"])
     authors = []
     for name in paper["authors"]:
         label = escape(name)

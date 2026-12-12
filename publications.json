@@ -18,7 +18,8 @@
       "Cheng Meng"
     ],
     "venue": "AAAI 2027 · Accepted",
-    "pdf": "papers/srot-aaai-2027.pdf",
+    "pdf": "srot.pdf",
+    "pdf_source": "papers/srot-aaai-2027.pdf",
     "code": "https://github.com/ChengshuoDu/SROT"
   },
   {
@@ -41,7 +42,8 @@
       "Cheng Meng"
     ],
     "venue": "AAAI 2027 · Accepted",
-    "pdf": "papers/scot-aaai-2027.pdf",
+    "pdf": "scot.pdf",
+    "pdf_source": "papers/scot-aaai-2027.pdf",
     "code": "https://github.com/ChengshuoDu/SCOT"
   },
   {
