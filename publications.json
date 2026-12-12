@@ -49,27 +49,35 @@
     "venue": "EMNLP 2026",
     "title": "Beyond Truncation: Rethinking LLM Decoding as Ensemble Pruning",
     "authors": ["Dunyao Xue", "Chengshuo Du", "Zhengbo Wang", "Wenlin Dai", "Cheng Meng"],
-    "proceedings": "https://aclanthology.org/2026.emnlp-main.743/"
+    "proceedings": "https://aclanthology.org/2026.emnlp-main.743/",
+    "pdf": "https://aclanthology.org/2026.emnlp-main.743.pdf",
+    "code": "https://github.com/sapphirexdy/ME_decoding"
   },
   {
     "id": "mp-moe",
     "venue": "ICML 2026",
     "title": "Breaking the Echo Chamber: A Dynamic Ensemble Pruning Perspective on MoE",
     "authors": ["Xinlai Kang", "Dunyao Xue", "Zhengbo Wang", "Chengshuo Du", "Xinghao Chen", "Hang Zhou", "Hanting Chen", "Cheng Meng"],
-    "proceedings": "https://proceedings.mlr.press/v306/kang26q.html"
+    "proceedings": "https://proceedings.mlr.press/v306/kang26q.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kang26q/kang26q.pdf",
+    "code": "https://github.com/kxlkxl1999/MP-MoE"
   },
   {
     "id": "rwgsl",
     "venue": "ICDE 2025",
     "title": "Towards Scalable and Efficient Graph Structure Learning",
     "authors": ["Siqi Shen", "Wentao Zhang", "Chengshuo Du", "Chong Chen", "Fangcheng Fu", "Yingxia Shao", "Bin Cui"],
-    "proceedings": "https://doi.org/10.1109/ICDE65448.2025.00135"
+    "proceedings": "https://doi.org/10.1109/ICDE65448.2025.00135",
+    "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11113160",
+    "code": "https://github.com/infinity1009/RWGSL"
   },
   {
     "id": "bgslf",
     "venue": "ACML 2022",
     "title": "Balanced Spatial-Temporal Graph Structure Learning for Multivariate Time Series Forecasting: A Trade-off between Efficiency and Flexibility",
     "authors": ["Weijun Chen", "Yanze Wang", "Chengshuo Du", "Zhenglong Jia", "Feng Liu", "Ran Chen"],
-    "proceedings": "https://proceedings.mlr.press/v189/chen23a.html"
+    "proceedings": "https://proceedings.mlr.press/v189/chen23a.html",
+    "pdf": "https://proceedings.mlr.press/v189/chen23a/chen23a.pdf",
+    "code": "https://github.com/onceCWJ/BGSLF"
   }
 ]

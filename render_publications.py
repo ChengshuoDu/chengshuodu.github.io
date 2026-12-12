@@ -17,15 +17,19 @@ for paper in papers:
             mark += "†"
         authors.append(label + (f"<sup>{mark}</sup>" if mark else ""))
     p = {k: escape(v, quote=True) for k, v in paper.items() if isinstance(v, str)}
-    paper_url = p["proceedings"] if "proceedings" in p else p["pdf"]
-    code_link = ""
-    if "code" in p:
-        code_link = f' <a class="code-link" href="{p["code"]}" aria-label="{p["id"].upper()} code on GitHub">Code ↗</a>'
+    resource_links = []
+    for key, label in (("pdf", "PDF"), ("code", "Code"), ("talk", "Talk"), ("poster", "Poster")):
+        if p.get(key):
+            resource_links.append(f'<a href="{p[key]}" aria-label="{label} for {p["title"]}">{label}</a>')
+    venue = p["venue"]
+    if "proceedings" in p:
+        venue = f'<a href="{p["proceedings"]}">{venue}</a>'
     entries.append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
-          <p class="meta">{p['venue']}</p>
+          <p class="meta">{venue}</p>
           <div>
-            <h3 id="{p['id']}-title"><a href="{paper_url}">{p['title']}</a></h3>
-            <p class="authors">{", ".join(authors)}{code_link}</p>
+            <h3 id="{p['id']}-title">{p['title']}</h3>
+            <p class="authors">{", ".join(authors)}</p>
+            <div class="paper-links">{" ".join(resource_links)}</div>
           </div>
         </article>''')
 
