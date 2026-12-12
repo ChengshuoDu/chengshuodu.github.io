@@ -1,123 +1,77 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Personal academic homepage for Chengshuo Du.">
-    <title>Chengshuo Du</title>
-    <link rel="stylesheet" href="assets/css/styles.css">
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Chengshuo Du homepage">
-        <span class="brand-mark">CD</span>
-        <span class="brand-text">Chengshuo Du</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Education and selected publications of Chengshuo Du, a doctoral student at Renmin University of China.">
+  <title>Chengshuo Du · Education &amp; Publications</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header>
+      <a class="signature" href="#top" aria-label="Chengshuo Du, top of page" lang="zh-CN">杜承朔</a>
+      <nav aria-label="Page navigation"><a href="#education">Education</a><a href="#publications">Publications</a></nav>
     </header>
-
-    <main id="top">
-      <section class="intro" aria-labelledby="intro-title">
-        <div class="intro-copy">
-          <p class="eyebrow">Personal Homepage</p>
-          <h1 id="intro-title">Chengshuo Du</h1>
-          <p class="lead">
-            This site is reserved for academic profile, research, publications,
-            projects, teaching, and contact information.
-          </p>
-          <div class="intro-actions" aria-label="Profile links">
-            <a class="button button-primary" href="#publications">Publications</a>
-            <a class="button button-secondary" href="#contact">Contact</a>
+    <main id="main">
+      <div class="hero">
+        <div class="identity">
+          <h1>Chengshuo Du</h1>
+          <p>PhD Student in Big Data and Artificial Intelligence<br><span>Renmin University of China</span></p>
+        </div>
+        <img class="field" src="assets/img/transport-field.webp" alt="" width="1080" height="480">
+      </div>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="degrees">
+          <article>
+            <p class="meta">PhD · Expected 2028</p>
+            <h3>Renmin University of China</h3>
+            <p>Institute of Statistics and Big Data</p>
+            <p>Big Data and Artificial Intelligence<br>Advisor: Cheng Meng · BDAL Lab</p>
+          </article>
+          <article>
+            <p class="meta">Bachelor’s degree</p>
+            <h3>Beihang University</h3>
+            <p>School of Mathematical Sciences</p>
+            <p>GPA: 3.8/4.0 · Class rank: 3/29</p>
+          </article>
+        </div>
+      </section>
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Selected Publications</h2>
+        <!-- papers:start -->
+        <article class="paper" aria-labelledby="srot-title">
+          <div class="plate"><img src="assets/img/srot-framework.webp" alt="SROT framework for extracting gradient features and selecting instruction data with optimal transport."></div>
+          <div class="paper-copy">
+            <p class="meta">AAAI 2027 · Accepted</p>
+            <h3 id="srot-title">SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection</h3>
+            <p class="authors"><strong>Chengshuo Du</strong><sup>*</sup>, Meizhi Yu<sup>*</sup>, Wenxuan Zhong, Ping Ma<sup>†</sup>, Cheng Meng<sup>†</sup></p>
+            <p class="abstract">SROT selects instruction-tuning examples by matching a target distribution. Examples compete for transport mass, so the selection accounts for how well they cover the target together.</p>
+            <div class="links">
+              <a href="assets/papers/srot.pdf" aria-label="SROT Paper + appendix (PDF)">Paper + appendix <span>PDF</span></a>
+              <a href="https://github.com/ChengshuoDu/SROT" aria-label="SROT code on GitHub">Code ↗</a>
+            </div>
           </div>
-        </div>
-        <figure class="profile-figure">
-          <img src="assets/img/profile-placeholder.svg" alt="Profile placeholder for Chengshuo Du">
-        </figure>
-      </section>
-
-      <section id="about" class="section" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="section-kicker">Profile</p>
-          <h2 id="about-title">About</h2>
-        </div>
-        <div class="section-body">
-          <p>
-            Bio coming soon.
-          </p>
-        </div>
-      </section>
-
-      <section id="research" class="section" aria-labelledby="research-title">
-        <div class="section-heading">
-          <p class="section-kicker">Focus</p>
-          <h2 id="research-title">Research</h2>
-        </div>
-        <div class="section-body">
-          <div class="topic-grid">
-            <article class="topic-card">
-              <h3>Research Area</h3>
-              <p>Details coming soon.</p>
-            </article>
-            <article class="topic-card">
-              <h3>Methods</h3>
-              <p>Details coming soon.</p>
-            </article>
-            <article class="topic-card">
-              <h3>Applications</h3>
-              <p>Details coming soon.</p>
-            </article>
+        </article>
+        <article class="paper" aria-labelledby="scot-title">
+          <div class="plate"><img src="assets/img/scot-framework.webp" alt="SCOT decoding framework showing how token probabilities and semantic anchors determine the candidate set."></div>
+          <div class="paper-copy">
+            <p class="meta">AAAI 2027 · Accepted</p>
+            <h3 id="scot-title">Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport</h3>
+            <p class="authors"><strong>Chengshuo Du</strong><sup>*</sup>, Dunyao Xue<sup>*</sup>, Bowen Yang, Wenxuan Zhong, Ping Ma<sup>†</sup>, Cheng Meng<sup>†</sup></p>
+            <p class="abstract">SCOT chooses candidate tokens at each decoding step. It uses model probabilities to set token capacities and embedding distances to preserve distinct semantic directions.</p>
+            <div class="links">
+              <a href="assets/papers/scot.pdf" aria-label="SCOT Extended paper (PDF)">Extended paper <span>PDF</span></a>
+              <a href="https://github.com/ChengshuoDu/SCOT" aria-label="SCOT code on GitHub">Code ↗</a>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="publications" class="section" aria-labelledby="publications-title">
-        <div class="section-heading">
-          <p class="section-kicker">Selected Work</p>
-          <h2 id="publications-title">Publications</h2>
-        </div>
-        <div class="section-body">
-          <ol class="publication-list">
-            <li>Publications coming soon.</li>
-          </ol>
-        </div>
-      </section>
-
-      <section id="projects" class="section" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="section-kicker">Work</p>
-          <h2 id="projects-title">Projects</h2>
-        </div>
-        <div class="section-body">
-          <div class="project-list">
-            <article class="project-card">
-              <h3>Project Title</h3>
-              <p>Project details coming soon.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
-        <div class="section-heading">
-          <p class="section-kicker">Reach Out</p>
-          <h2 id="contact-title">Contact</h2>
-        </div>
-        <div class="section-body">
-          <p>
-            Contact details coming soon.
-          </p>
-        </div>
+        </article>
+        <!-- papers:end -->
+        <p class="author-note"><sup>*</sup> Equal contribution. <sup>†</sup> Corresponding authors.</p>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <p>© <span id="year">2026</span> Chengshuo Du. Built with GitHub Pages.</p>
-    </footer>
-  </body>
+  </div>
+</body>
 </html>

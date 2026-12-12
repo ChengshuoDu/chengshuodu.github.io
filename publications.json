@@ -1,0 +1,51 @@
+[
+  {
+    "id": "srot",
+    "title": "SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection",
+    "authors": [
+      "Chengshuo Du",
+      "Meizhi Yu",
+      "Wenxuan Zhong",
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "equal": [
+      "Chengshuo Du",
+      "Meizhi Yu"
+    ],
+    "corresponding": [
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "venue": "AAAI 2027 · Accepted",
+    "summary": "SROT selects instruction-tuning examples by matching a target distribution. Examples compete for transport mass, so the selection accounts for how well they cover the target together.",
+    "pdfLabel": "Paper + appendix",
+    "code": "https://github.com/ChengshuoDu/SROT",
+    "alt": "SROT framework for extracting gradient features and selecting instruction data with optimal transport."
+  },
+  {
+    "id": "scot",
+    "title": "Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport",
+    "authors": [
+      "Chengshuo Du",
+      "Dunyao Xue",
+      "Bowen Yang",
+      "Wenxuan Zhong",
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "equal": [
+      "Chengshuo Du",
+      "Dunyao Xue"
+    ],
+    "corresponding": [
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "venue": "AAAI 2027 · Accepted",
+    "summary": "SCOT chooses candidate tokens at each decoding step. It uses model probabilities to set token capacities and embedding distances to preserve distinct semantic directions.",
+    "pdfLabel": "Extended paper",
+    "code": "https://github.com/ChengshuoDu/SCOT",
+    "alt": "SCOT decoding framework showing how token probabilities and semantic anchors determine the candidate set."
+  }
+]
