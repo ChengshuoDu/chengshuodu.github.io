@@ -81,5 +81,29 @@
     "proceedings": "https://proceedings.mlr.press/v189/chen23a.html",
     "pdf": "https://proceedings.mlr.press/v189/chen23a/chen23a.pdf",
     "code": "https://github.com/onceCWJ/BGSLF"
+  },
+  {
+    "id": "wasserstein-clustering",
+    "target": "JMLR",
+    "title": "A Wasserstein Convex Clustering Framework for Distribution-Valued Processes",
+    "authors": ["Peize Wang", "Chengshuo Du", "Yuzheng Dong", "Meixia Lin", "Cheng Meng"],
+    "equal": ["Peize Wang", "Chengshuo Du"],
+    "corresponding": ["Meixia Lin", "Cheng Meng"]
+  },
+  {
+    "id": "era5-humidity",
+    "target": "JASA",
+    "title": "A Decomposition-Based Framework for Forecasting ERA5 Three-Dimensional Relative Humidity via Wasserstein Kernel Regression",
+    "authors": ["Chengshuo Du", "Zhenhua Lin", "Cheng Meng", "Xinghao Qiao"],
+    "alphabetical": true,
+    "corresponding": ["Cheng Meng", "Xinghao Qiao"]
+  },
+  {
+    "id": "unitot",
+    "target": "ICML",
+    "title": "UniToT: A Unified Framework for Tensor-on-Tensor Regression with Sequential Component Analysis",
+    "authors": ["Tianxiang Hao", "Chengshuo Du", "Ya Zhou", "Kejun He", "Cheng Meng", "Haohuan Fu"],
+    "equal": ["Tianxiang Hao", "Chengshuo Du"],
+    "corresponding": ["Cheng Meng", "Haohuan Fu"]
   }
 ]

@@ -6,7 +6,7 @@ from shutil import copyfile
 
 root = Path(__file__).resolve().parent
 papers = json.loads((root / "publications.json").read_text(encoding="utf-8"))
-entries = []
+sections = {"papers": [], "working-papers": []}
 for paper in papers:
     if "pdf_source" in paper:
         copyfile(root / paper["pdf_source"], root / paper["pdf"])
@@ -24,20 +24,34 @@ for paper in papers:
     for key, label in (("pdf", "PDF"), ("code", "Code"), ("talk", "Talk"), ("poster", "Poster")):
         if p.get(key):
             resource_links.append(f'<a href="{p[key]}" aria-label="{label} for {p["title"]}">{label}</a>')
-    venue = p["venue"]
+    links = ""
+    if resource_links:
+        links = f'\n            <div class="paper-links">{" ".join(resource_links)}</div>'
+    byline = ", ".join(authors)
+    if paper.get("alphabetical"):
+        byline += ' <em>(alphabetical order)</em>'
+    if "target" in p:
+        section = "working-papers"
+        venue = f'Target · {p["target"]}'
+    else:
+        section = "papers"
+        venue = p["venue"]
     if "proceedings" in p:
         venue = f'<a href="{p["proceedings"]}">{venue}</a>'
-    entries.append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
+    sections[section].append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
           <p class="meta">{venue}</p>
           <div>
             <h3 id="{p['id']}-title">{p['title']}</h3>
-            <p class="authors">{", ".join(authors)}</p>
-            <div class="paper-links">{" ".join(resource_links)}</div>
+            <p class="authors">{byline}</p>{links}
           </div>
         </article>''')
 
 page = root / "index.html"
-head, tail = page.read_text(encoding="utf-8").split("<!-- papers:start -->")
-_, tail = tail.split("<!-- papers:end -->")
-page.write_text(head + "<!-- papers:start -->\n" + "\n".join(entries)
-                + "\n        <!-- papers:end -->" + tail, encoding="utf-8")
+html = page.read_text(encoding="utf-8")
+for section, entries in sections.items():
+    start = f"<!-- {section}:start -->"
+    end = f"<!-- {section}:end -->"
+    head, rest = html.split(start)
+    _, tail = rest.split(end)
+    html = head + start + "\n" + "\n".join(entries) + "\n        " + end + tail
+page.write_text(html, encoding="utf-8")
