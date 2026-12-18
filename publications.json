@@ -83,6 +83,14 @@
     "code": "https://github.com/onceCWJ/BGSLF"
   },
   {
+    "id": "cbwdm",
+    "target": "JCGS",
+    "status": "In revision",
+    "title": "A Unified Framework for Batch and Online Ensemble Pruning via Conditional Bures–Wasserstein Dependency Measure",
+    "authors": ["Chengshuo Du", "Peize Wang", "Cheng Meng"],
+    "corresponding": ["Cheng Meng"]
+  },
+  {
     "id": "wasserstein-clustering",
     "target": "JMLR",
     "title": "A Wasserstein Convex Clustering Framework for Distribution-Valued Processes",

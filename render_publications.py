@@ -32,7 +32,7 @@ for paper in papers:
         byline += ' <em>(alphabetical order)</em>'
     if "target" in p:
         section = "working-papers"
-        venue = f'Target · {p["target"]}'
+        venue = f'{p["target"]} · {p["status"]}' if p.get("status") else f'Target · {p["target"]}'
     else:
         section = "papers"
         venue = p["venue"]
