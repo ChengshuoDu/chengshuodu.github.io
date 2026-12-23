@@ -41,7 +41,8 @@
       "Ping Ma",
       "Cheng Meng"
     ],
-    "venue": "AAAI 2027 · Oral",
+    "venue": "AAAI 2027",
+    "presentation": "Oral",
     "pdf": "scot.pdf",
     "pdf_source": "papers/scot-aaai-2027.pdf",
     "code": "https://github.com/ChengshuoDu/SCOT"

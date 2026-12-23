@@ -38,6 +38,8 @@ for paper in papers:
         venue = p["venue"]
     if "proceedings" in p:
         venue = f'<a href="{p["proceedings"]}">{venue}</a>'
+    if p.get("presentation"):
+        venue += f' <strong class="presentation">{p["presentation"]}</strong>'
     sections[section].append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
           <p class="meta">{venue}</p>
           <div>
