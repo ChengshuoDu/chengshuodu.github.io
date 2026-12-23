@@ -1,28 +1,5 @@
 [
   {
-    "id": "srot",
-    "title": "SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection",
-    "authors": [
-      "Chengshuo Du",
-      "Meizhi Yu",
-      "Wenxuan Zhong",
-      "Ping Ma",
-      "Cheng Meng"
-    ],
-    "equal": [
-      "Chengshuo Du",
-      "Meizhi Yu"
-    ],
-    "corresponding": [
-      "Ping Ma",
-      "Cheng Meng"
-    ],
-    "venue": "AAAI 2027 · Accepted",
-    "pdf": "srot.pdf",
-    "pdf_source": "papers/srot-aaai-2027.pdf",
-    "code": "https://github.com/ChengshuoDu/SROT"
-  },
-  {
     "id": "scot",
     "title": "Rethinking LLM Decoding from a Token Mass Competition Perspective via Source-Capacitated Optimal Transport",
     "authors": [
@@ -46,6 +23,29 @@
     "pdf": "scot.pdf",
     "pdf_source": "papers/scot-aaai-2027.pdf",
     "code": "https://github.com/ChengshuoDu/SCOT"
+  },
+  {
+    "id": "srot",
+    "title": "SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection",
+    "authors": [
+      "Chengshuo Du",
+      "Meizhi Yu",
+      "Wenxuan Zhong",
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "equal": [
+      "Chengshuo Du",
+      "Meizhi Yu"
+    ],
+    "corresponding": [
+      "Ping Ma",
+      "Cheng Meng"
+    ],
+    "venue": "AAAI 2027",
+    "pdf": "srot.pdf",
+    "pdf_source": "papers/srot-aaai-2027.pdf",
+    "code": "https://github.com/ChengshuoDu/SROT"
   },
   {
     "id": "me-decoding",
