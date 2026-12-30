@@ -120,5 +120,12 @@
     "target": "ICML",
     "title": "Beyond Outcome Labeling: Active Recalibration with Partial Measurements for Costly Covariates and Outcomes",
     "authors": []
+  },
+  {
+    "id": "neural-spectral-demixing",
+    "target": "JACS",
+    "title": "Neural Spectral Demixing of Multiple Unknown Components under Strong Spectral Overlap",
+    "authors": ["Chengshuo Du", "Yiheng Lei", "Jiaheng Cui", "Yingchuan Zhang", "Yanjun Yang", "Chrysafis Andreou", "Cheng Meng", "Ping Ma", "Yiping Zhao"],
+    "corresponding": ["Ping Ma", "Yiping Zhao"]
   }
 ]
