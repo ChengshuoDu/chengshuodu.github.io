@@ -93,7 +93,7 @@
   },
   {
     "id": "wasserstein-clustering",
-    "target": "JMLR",
+    "target": "ICML",
     "title": "A Wasserstein Convex Clustering Framework for Distribution-Valued Processes",
     "authors": ["Peize Wang", "Chengshuo Du", "Yuzheng Dong", "Meixia Lin", "Cheng Meng"],
     "equal": ["Peize Wang", "Chengshuo Du"],
@@ -114,5 +114,11 @@
     "authors": ["Tianxiang Hao", "Chengshuo Du", "Ya Zhou", "Kejun He", "Cheng Meng", "Haohuan Fu"],
     "equal": ["Tianxiang Hao", "Chengshuo Du"],
     "corresponding": ["Cheng Meng", "Haohuan Fu"]
+  },
+  {
+    "id": "beyond-outcome-labeling",
+    "target": "ICML",
+    "title": "Beyond Outcome Labeling: Active Recalibration with Partial Measurements for Costly Covariates and Outcomes",
+    "authors": []
   }
 ]

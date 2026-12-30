@@ -30,6 +30,7 @@ for paper in papers:
     byline = ", ".join(authors)
     if paper.get("alphabetical"):
         byline += ' <em>(alphabetical order)</em>'
+    author_line = f'\n            <p class="authors">{byline}</p>' if byline else ""
     if "target" in p:
         section = "working-papers"
         venue = f'{p["target"]} · {p["status"]}' if p.get("status") else f'Target · {p["target"]}'
@@ -43,8 +44,7 @@ for paper in papers:
     sections[section].append(f'''        <article class="paper" aria-labelledby="{p['id']}-title">
           <p class="meta">{venue}</p>
           <div>
-            <h3 id="{p['id']}-title">{p['title']}</h3>
-            <p class="authors">{byline}</p>{links}
+            <h3 id="{p['id']}-title">{p['title']}</h3>{author_line}{links}
           </div>
         </article>''')
 
